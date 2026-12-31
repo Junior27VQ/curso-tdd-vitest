@@ -14,4 +14,7 @@ describe('calcularEnvio', () => {
         const resultado = calcularEnvio(150);
         expect(resultado).toBe(0);
     });
+    it('debe lanzar un error para una compra negativa', () => {
+        expect(() => calcularEnvio(-20)).toThrow('El monto de la compra no puede ser negativo');
+    });
 });
