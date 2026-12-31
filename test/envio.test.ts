@@ -10,4 +10,8 @@ describe('calcularEnvio', () => {
         const resultado = calcularEnvio(70);
         expect(resultado).toBe(3);
     });
+    it('debe cobrar $0 para una compra de $150', () => {
+        const resultado = calcularEnvio(150);
+        expect(resultado).toBe(0);
+    });
 });
